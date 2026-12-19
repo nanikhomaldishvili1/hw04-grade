@@ -1,7 +1,7 @@
 | Score | Expected | Printed |
 | :--- | :--- | :--- |
-| 0 | F / not passed | [output for 0] |
-| 50 | F / not passed | [output for 50] |
-| 51 | D / passed | [output for 51] |
+| 0 | F / not passed |status: not passed failed |                                  
+| 50 | F / not passed | status: not passed failed |
+| 51 | D / passed |status: passed needs approvement |
 | 83 | B / passed | status: passed, good |
-| 100 | A / passed | [output for 100] |
+| 100 | A / passed |status: passed excellent |
