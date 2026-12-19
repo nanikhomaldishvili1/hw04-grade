@@ -1,9 +1,7 @@
-┌─────────┬───────┬───────┬──────────────┐
-│ (index) │ score │ grade │ status       │
-├─────────┼───────┼───────┼──────────────┤
-│ 0       │ 0     │ 'F'   │ 'not passed' │
-│ 1       │ 50    │ 'F'   │ 'not passed' │
-│ 2       │ 51    │ 'D'   │ 'passed'     │
-│ 3       │ 83    │ 'B'   │ 'passed'     │
-│ 4       │ 100   │ 'A'   │ 'passed'     │
-└─────────┴───────┴───────┴──────────────┘
+| Score | Expected | Printed |
+| :--- | :--- | :--- |
+| 0 | F / not passed | [output for 0] |
+| 50 | F / not passed | [output for 50] |
+| 51 | D / passed | [output for 51] |
+| 83 | B / passed | status: passed, good |
+| 100 | A / passed | [output for 100] |
