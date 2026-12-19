@@ -38,3 +38,10 @@ switch (grade) {
     default:
     console.log("unknown");
 }
+console.table([
+{ score: 0, grade: "F", status: "not passed" },
+{ score: 50, grade: "F", status: "not passed" },
+{ score: 51, grade: "D", status: "passed" },
+{ score: 83, grade: "B", status: "passed" },
+{ score: 100, grade: "A", status: "passed" }
+]);
