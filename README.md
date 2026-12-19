@@ -1,6 +1,9 @@
-Score	Expected	Printed
-0	F / not passed	status: not passed failed
-50	F / not passed	status: not passed failed
-51	D / passed	status: passed needs approvement
-83	B / passed	status: passed good
-100	A / passed	status: passed excellent
+┌─────────┬───────┬───────┬──────────────┐
+│ (index) │ score │ grade │ status       │
+├─────────┼───────┼───────┼──────────────┤
+│ 0       │ 0     │ 'F'   │ 'not passed' │
+│ 1       │ 50    │ 'F'   │ 'not passed' │
+│ 2       │ 51    │ 'D'   │ 'passed'     │
+│ 3       │ 83    │ 'B'   │ 'passed'     │
+│ 4       │ 100   │ 'A'   │ 'passed'     │
+└─────────┴───────┴───────┴──────────────┘
